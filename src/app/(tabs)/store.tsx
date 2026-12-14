@@ -53,7 +53,7 @@ export default function Store() {
       {!storeReady ? (
         <Card title="Store not connected yet">
           <Text style={fonts.body}>
-            Purchases need RevenueCat keys in .env and a development build (they don't work in Expo Go). Planned packs: 3 clips for $4.99, 10 clips for $12.99, and Tooth Club at $3.99 a month for 4 clips.
+            Purchases need RevenueCat keys in .env and a development build (they do not work in Expo Go). Planned packs: 3 clips for $4.99, 10 clips for $12.99, and Tooth Club at $3.99 a month for 4 clips.
           </Text>
         </Card>
       ) : null}

@@ -4,7 +4,11 @@ import type { ColorValue } from 'react-native';
 import { colors } from '../../lib/theme';
 
 type Icon = keyof typeof Ionicons.glyphMap;
-const icon = (name: Icon) => ({ color, size }: { color: ColorValue; size: number }) => <Ionicons name={name} color={color as string} size={size} />;
+function icon(name: Icon) {
+  return function TabIcon({ color, size }: { color: ColorValue; size: number }) {
+    return <Ionicons name={name} color={color as string} size={size} />;
+  };
+}
 
 export default function TabsLayout() {
   return (
