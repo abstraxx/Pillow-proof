@@ -1,0 +1,6 @@
+# Only the settings this app depends on; `supabase init` adds the rest.
+[auth]
+enable_anonymous_sign_ins = true
+
+[functions.revenuecat-webhook]
+verify_jwt = false

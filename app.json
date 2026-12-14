@@ -1,25 +1,52 @@
 {
   "expo": {
-    "name": "pillow-proof",
+    "name": "Pillow Proof",
     "slug": "pillow-proof",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.abstraxx.pillowproof"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#0d1430",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.abstraxx.pillowproof"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-video",
+      "expo-sharing",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Pillow Proof uses a photo of the bedroom to film the tooth fairy's visit.",
+          "cameraPermission": "Pillow Proof uses the camera to take a photo of the bed and pillow."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Pillow Proof saves fairy videos to your photos.",
+          "savePhotosPermission": "Pillow Proof saves fairy videos to your photos.",
+          "isAccessMediaLocationEnabled": false
+        }
+      ]
+    ],
+    "scheme": "pillowproof",
+    "backgroundColor": "#0d1430",
+    "experiments": {
+      "typedRoutes": true
     }
   }
 }
